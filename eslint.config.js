@@ -41,7 +41,12 @@ export default defineConfig(
 			perfectionist
 		},
 		rules: {
-			'perfectionist/sort-imports': 'error'
+			'perfectionist/sort-imports': [
+				'error',
+				{
+					newlinesBetween: 0
+				}
+			]
 		}
 	}
 );

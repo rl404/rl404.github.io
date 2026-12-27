@@ -1,6 +1,5 @@
 <script lang="ts">
 	import type { EducationalOrganization, Organization, ProfilePage, WithContext } from 'schema-dts';
-
 	import { data } from '#lib/const.ts';
 
 	const schema: WithContext<ProfilePage> = {
