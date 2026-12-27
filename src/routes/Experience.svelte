@@ -1,15 +1,15 @@
 <script lang="ts">
-	import Border from '$lib/components/commons/Border.svelte';
-	import CalendarIcon from '$lib/components/icons/CalendarIcon.svelte';
-	import LocationIcon from '$lib/components/icons/LocationIcon.svelte';
-	import UsersIcon from '$lib/components/icons/UsersIcon.svelte';
-	import { data } from '$lib/const';
+	import Border from '#lib/components/commons/Border.svelte';
+	import CalendarIcon from '#lib/components/icons/CalendarIcon.svelte';
+	import LocationIcon from '#lib/components/icons/LocationIcon.svelte';
+	import UsersIcon from '#lib/components/icons/UsersIcon.svelte';
+	import { data } from '#lib/const.ts';
 
-	let useSimple: boolean = false;
+	let useSimple = $state<boolean>(false);
 </script>
 
 <div class="flex items-center justify-between gap-2">
-	<div class="flex items-end gap-2">
+	<div class="flex items-center gap-2">
 		<h2 id="experience" class="text-3xl font-bold">Experience</h2>
 		<span class="hover">— {data.experiences.length.toLocaleString()}</span>
 	</div>
@@ -33,15 +33,15 @@
 					{/if}
 				</h3>
 				<div class="hover flex items-center gap-1">
-					<UsersIcon class="text-primary h-4 w-4" />
+					<UsersIcon class="h-4 w-4 text-primary" />
 					<span>{exp.team}</span>
 				</div>
 				<div class="hover flex items-center gap-1">
-					<LocationIcon class="text-primary h-4 w-4" />
+					<LocationIcon class="h-4 w-4 text-primary" />
 					<span>{exp.location}</span>
 				</div>
 				<div class="hover flex items-center gap-1">
-					<CalendarIcon class="text-primary h-4 w-4" />
+					<CalendarIcon class="h-4 w-4 text-primary" />
 					<span>{exp.startDate} - {exp.endDate}</span>
 				</div>
 			</div>

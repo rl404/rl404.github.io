@@ -1,11 +1,11 @@
 <script lang="ts">
-	import Border from '$lib/components/commons/Border.svelte';
-	import CalendarIcon from '$lib/components/icons/CalendarIcon.svelte';
-	import LocationIcon from '$lib/components/icons/LocationIcon.svelte';
-	import { data } from '$lib/const';
+	import Border from '#lib/components/commons/Border.svelte';
+	import CalendarIcon from '#lib/components/icons/CalendarIcon.svelte';
+	import LocationIcon from '#lib/components/icons/LocationIcon.svelte';
+	import { data } from '#lib/const.ts';
 </script>
 
-<div class="flex items-end gap-2">
+<div class="flex items-center gap-2">
 	<h2 id="education" class="text-3xl font-bold">Education</h2>
 	<span class="hover">— {data.educations.length.toLocaleString()}</span>
 </div>
@@ -20,11 +20,11 @@
 					<a href={edu.link} target="_blank" rel="external">{edu.school}</a>
 				</h3>
 				<div class="hover flex items-center gap-1">
-					<LocationIcon class="text-primary h-4 w-4" />
+					<LocationIcon class="h-4 w-4 text-primary" />
 					<span>{edu.location}</span>
 				</div>
 				<div class="hover flex items-center gap-1">
-					<CalendarIcon class="text-primary h-4 w-4" />
+					<CalendarIcon class="h-4 w-4 text-primary" />
 					<span>{edu.startDate} - {edu.endDate}</span>
 				</div>
 			</div>

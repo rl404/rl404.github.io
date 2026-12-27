@@ -1,10 +1,10 @@
 <script lang="ts">
 	import Analytics from './Analytics.svelte';
 
-	export let title: string = "Axel Oktavian Antonio's Portfolio";
-	export let description: string =
+	const title: string = "Axel Oktavian Antonio's Portfolio";
+	const description: string =
 		"All Axel's information related with education, experience, and portfolio.";
-	export let image: string = '/profile.jpg';
+	const image: string = '/profile.jpg';
 </script>
 
 <svelte:head>
