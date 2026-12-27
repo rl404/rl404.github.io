@@ -1,6 +1,7 @@
 <script lang="ts">
-	import Border from '$lib/components/commons/Border.svelte';
-	import Head from '$lib/components/commons/Head.svelte';
+	import Border from '#lib/components/commons/Border.svelte';
+	import Head from '#lib/components/commons/Head.svelte';
+
 	import Activity from './Activity.svelte';
 	import Details from './Details.svelte';
 	import Education from './Education.svelte';

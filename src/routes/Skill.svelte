@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Border from '$lib/components/commons/Border.svelte';
-	import { data } from '$lib/const';
+	import Border from '#lib/components/commons/Border.svelte';
+	import { data } from '#lib/const.ts';
 
 	const count =
 		data.skills.language.length +
@@ -11,7 +11,7 @@
 		data.skills.devops.length;
 </script>
 
-<div class="flex items-end gap-2">
+<div class="flex items-center gap-2">
 	<h2 id="skill" class="text-3xl font-bold">Skills</h2>
 	<span class="hover">— {count.toLocaleString()}</span>
 </div>

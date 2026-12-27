@@ -1,6 +1,7 @@
 <script lang="ts">
-	import { data } from '$lib/const';
 	import type { EducationalOrganization, Organization, ProfilePage, WithContext } from 'schema-dts';
+
+	import { data } from '#lib/const.ts';
 
 	const schema: WithContext<ProfilePage> = {
 		'@context': 'https://schema.org',
@@ -31,24 +32,18 @@
 				address: data.experiences[0].location
 			},
 			alumniOf: [
-				...data.experiences.slice(1).map(
-					(e) =>
-						({
-							'@type': 'Organization',
-							name: e.company,
-							url: e.link,
-							address: e.location
-						}) as WithContext<Organization>
-				),
-				...data.educations.map(
-					(e) =>
-						({
-							'@type': 'EducationalOrganization',
-							name: e.school,
-							url: e.link,
-							address: e.location
-						}) as WithContext<EducationalOrganization>
-				)
+				...data.experiences.slice(1).map<Organization>((e) => ({
+					'@type': 'Organization',
+					name: e.company,
+					url: e.link,
+					address: e.location
+				})),
+				...data.educations.map<EducationalOrganization>((e) => ({
+					'@type': 'EducationalOrganization',
+					name: e.school,
+					url: e.link,
+					address: e.location
+				}))
 			],
 			knowsLanguage: data.languages.map((l) => ({
 				'@type': 'Language',
